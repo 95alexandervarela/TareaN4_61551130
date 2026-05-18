@@ -1,0 +1,14 @@
+{
+  "name": "tarean4-61551130",
+  "version": "1.0.0",
+  "description": "Ejemplo de API backend usando Node.js y Express.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
